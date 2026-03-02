@@ -1,0 +1,123 @@
+.services-page .page-hero {
+  background: linear-gradient(135deg, #1a3c6e, #2a5298);
+  color: #fff;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.services-page .page-hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 0.75rem;
+}
+
+.services-page .page-hero p {
+  color: #cdd8ea;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.services-list {
+  padding: 5rem 0;
+  background: #f7f9fc;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(26, 60, 110, 0.12);
+}
+
+.service-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.service-card__icon {
+  font-size: 2rem;
+}
+
+.service-card__title {
+  font-size: 1.15rem;
+  color: #1a3c6e;
+  font-weight: 700;
+}
+
+.service-card__features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.service-card__features li {
+  font-size: 0.92rem;
+  color: #555;
+}
+
+.check {
+  color: #2a5298;
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+
+.service-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.service-card__price {
+  font-weight: 700;
+  color: #f0b429;
+  font-size: 0.95rem;
+}
+
+/* Shared btn styles (imported via index.css) */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn--primary {
+  background: #1a3c6e;
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: #2a5298;
+}
+
+.btn--sm {
+  padding: 0.45rem 1rem;
+  font-size: 0.875rem;
+}
